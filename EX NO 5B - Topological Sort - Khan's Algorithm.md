@@ -1,7 +1,7 @@
 
 # EX 5B Topological Sort - Khan's Algorithm
 
-## DATE: 19-09-2026
+## DATE: 
 
 ## AIM:
 To write a Java program to for given constraints.
@@ -48,8 +48,8 @@ If all tasks are processed, print the task order; otherwise, print “Release ca
 
 ## Program:
 ```
-Developed by: ibrahim fedah s
-Register Number: 212223240056
+Developed by: MOHAMED FAIZAL M
+Register Number: 212223243002
 
 import java.util.*;
 
